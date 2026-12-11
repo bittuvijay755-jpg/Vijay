@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Vijay Men's Wear offers men's fashion in Dalsinghsarai, Samastipur, Bihar.">
+  <meta name="theme-color" content="#111111">
+  <title>Vijay Men's Wear | Men's Fashion in Dalsinghsarai</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #171717;
+      --gold: #c79b45;
+      --cream: #f7f4ee;
+      --muted: #6b6b6b;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: #fff;
+      color: var(--ink);
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    a:focus-visible {
+      outline: 3px solid var(--gold);
+      outline-offset: 4px;
+    }
+
+    .site-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      padding: 18px 6%;
+      background: #111;
+      color: #fff;
+    }
+
+    .brand {
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: 1.5px;
+    }
+
+    .brand span {
+      color: var(--gold);
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+
+    nav a {
+      color: #fff;
+      font-size: 14px;
+      text-decoration: none;
+    }
+
+    nav a:hover {
+      color: #e4bd70;
+    }
+
+    .hero {
+      display: flex;
+      min-height: 440px;
+      align-items: center;
+      padding: 55px 8%;
+      background:
+        linear-gradient(90deg, rgb(0 0 0 / 82%), rgb(0 0 0 / 20%)),
+        url("https://images.unsplash.com/photo-1516257984-b1b4d707412e?auto=format&fit=crop&w=1800&q=85") center / cover;
+      color: #fff;
+    }
+
+    .hero-content {
+      max-width: 560px;
+    }
+
+    .eyebrow {
+      color: #e4bd70;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 14px 0;
+      font-size: clamp(38px, 6vw, 64px);
+      line-height: 1.04;
+    }
+
+    .hero p {
+      color: #eee;
+      font-size: 17px;
+      line-height: 1.6;
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 14px 22px;
+      border-radius: 3px;
+      background: var(--gold);
+      color: #111;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .button:hover {
+      background: #ddb45e;
+    }
+
+    section {
+      padding: 55px 7%;
+      scroll-margin-top: 20px;
+    }
+
+    .section-heading {
+      margin-bottom: 30px;
+      text-align: center;
+    }
+
+    .section-heading h2 {
+      margin: 0 0 8px;
+      font-size: 30px;
+    }
+
+    .section-heading p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .categories,
+    .products {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .category {
+      padding: 25px 12px;
+      border-radius: 6px;
+      background: var(--cream);
+      font-weight: 700;
+      text-align: center;
+    }
+
+    .category-icon {
+      display: block;
+      margin-bottom: 10px;
+      font-size: 30px;
+    }
+
+    .products-section {
+      background: #fafafa;
+    }
+
+    .product {
+      overflow: hidden;
+      border: 1px solid #eee;
+      border-radius: 6px;
+      background: #fff;
+    }
+
+    .product img {
+      display: block;
+      width: 100%;
+      height: 230px;
+      object-fit: cover;
+    }
+
+    .product-info {
+      padding: 15px;
+    }
+
+    .product h3 {
+      margin: 0 0 7px;
+      font-size: 17px;
+    }
+
+    .product p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.5;
+    }
+
+    .note {
+      margin: 18px 0 0;
+      color: #777;
+      font-size: 12px;
+      text-align: center;
+    }
+
+    .contact-section {
+      background: #171717;
+      color: #fff;
+      text-align: center;
+    }
+
+    .contact-section .section-heading p,
+    .contact-section > p {
+      color: #ddd;
+    }
+
+    .contact-section > p {
+      line-height: 1.6;
+    }
+
+    .contact-section .button {
+      margin-top: 10px;
+    }
+
+    .site-footer {
+      padding: 25px 6%;
+      background: #0d0d0d;
+      color: #ccc;
+      font-size: 13px;
+      line-height: 1.8;
+      text-align: center;
+    }
+
+    .site-footer strong {
+      color: #fff;
+    }
+
+    @media (max-width: 760px) {
+      section {
+        padding: 42px 5%;
+      }
+
+      .categories,
+      .products {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .product img {
+        height: 180px;
+      }
+    }
+
+    @media (max-width: 420px) {
+      .products {
+        gap: 10px;
+      }
+
+      .product img {
+        height: 145px;
+      }
+
+      .product-info {
+        padding: 10px;
+      }
+
+      .product h3 {
+        font-size: 15px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">VIJAY <span>MEN'S WEAR</span></div>
+    <nav aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#collections">Collections</a>
+      <a href="#products">Products</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <div class="eyebrow">Style that speaks</div>
+        <h1>Upgrade Your<br>Everyday Style.</h1>
+        <p>Discover men's fashion for every occasion. Find your style at Vijay Men's Wear, Dalsinghsarai.</p>
+        <a class="button" href="#products">Explore Collection</a>
+      </div>
+    </section>
+
+    <section id="collections">
+      <div class="section-heading">
+        <h2>Our Collections</h2>
+        <p>Fresh styles for every wardrobe</p>
+      </div>
+      <div class="categories">
+        <div class="category"><span class="category-icon" aria-hidden="true">👔</span>Shirts</div>
+        <div class="category"><span class="category-icon" aria-hidden="true">👖</span>Jeans &amp; Pants</div>
+        <div class="category"><span class="category-icon" aria-hidden="true">👕</span>T-Shirts</div>
+        <div class="category"><span class="category-icon" aria-hidden="true">🧥</span>Jackets</div>
+      </div>
+    </section>
+
+    <section class="products-section" id="products">
+      <div class="section-heading">
+        <h2>Featured Styles</h2>
+        <p>A preview of the styles available in our store</p>
+      </div>
+      <div class="products">
+        <article class="product">
+          <img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=700&q=80" alt="Men's casual shirt">
+          <div class="product-info">
+            <h3>Casual Shirts</h3>
+            <p>Smart looks for everyday wear.</p>
+          </div>
+        </article>
+        <article class="product">
+          <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=700&q=80" alt="Denim jeans">
+          <div class="product-info">
+            <h3>Denim Jeans</h3>
+            <p>Easy style and everyday comfort.</p>
+          </div>
+        </article>
+        <article class="product">
+          <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=700&q=80" alt="Men's T-shirt">
+          <div class="product-info">
+            <h3>T-Shirts</h3>
+            <p>Relaxed styles for every day.</p>
+          </div>
+        </article>
+        <article class="product">
+          <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=700&q=80" alt="Men's jacket">
+          <div class="product-info">
+            <h3>Jackets</h3>
+            <p>Layer up with a confident look.</p>
+          </div>
+        </article>
+      </div>
+      <p class="note">Product photos are sample images. Replace them with your shop's actual products, sizes and prices.</p>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="section-heading">
+        <h2>Visit Vijay Men's Wear</h2>
+        <p>Dalsinghsarai, Samastipur, Bihar</p>
+      </div>
+      <p>For product details and orders, message us on WhatsApp: <strong>+91 96081 59882</strong>.</p>
+      <a class="button" href="https://wa.me/919608159882?text=Hello%20Vijay%20Men%27s%20Wear%2C%20I%20want%20to%20place%20an%20order." target="_blank" rel="noopener noreferrer">Order on WhatsApp</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <strong>VIJAY MEN'S WEAR</strong><br>
+    Dalsinghsarai, Samastipur, Bihar<br>
+    &copy; 2026 Vijay Men's Wear. All rights reserved.
+  </footer>
+</body>
+</html>
